@@ -2,7 +2,7 @@ let topics=[],subjects=[];
 const $=id=>document.getElementById(id);
 async function init(){
  try{
-  const [t,s]=await Promise.all([fetch('database/topics.json'),fetch('database/subjects.json')]);
+  const [t,s]=await Promise.all([fetch('topics.json'),fetch('subjects.json')]);
   if(!t.ok||!s.ok)throw Error('Не удалось загрузить JSON');
   topics=await t.json();subjects=await s.json();
   subjects.forEach(s=>{let o=document.createElement('option');o.value=s.id;o.textContent=s.name;$('subject').append(o)});

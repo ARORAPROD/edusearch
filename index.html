@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7fc">
+<title>EduSearch — школьные знания</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#">Edu<span>Search</span></a><nav><a href="#catalog">Каталог</a><a href="#about">О проекте</a></nav></header>
+<section class="hero">
+<div class="pill">ШКОЛЬНАЯ ЭНЦИКЛОПЕДИЯ · 1–11 КЛАССЫ</div>
+<h1>Разберись в любой<br><span>школьной теме.</span></h1>
+<p>Ищи правила, теоремы и определения. Объясняем простым языком.</p>
+<div class="search"><input id="q" placeholder="Например: теорема Виета, фотосинтез..." autocomplete="off"><button id="searchBtn">Найти</button></div>
+<div class="small">Можно искать по названию темы, предмету или классу.</div>
+</section>
+<main id="catalog">
+<div class="toolbar"><div><h2>Каталог знаний</h2><p id="count">Загружаем базу тем…</p></div><div class="filters">
+<select id="grade"><option value="">Все классы</option></select>
+<select id="subject"><option value="">Все предметы</option></select>
+</div></div>
+<div id="results" class="results"></div>
+<section id="lesson" class="lesson hidden"></section>
+<section id="about" class="about"><h2>Как работает EduSearch</h2><p>Сейчас сайт использует встроенный каталог школьных тем. Для каждой темы постепенно добавляются полные объяснения, примеры и задания. ИИ-помощник будет подключён отдельным безопасным серверным модулем — секретный ключ нельзя размещать в открытом HTML или GitHub Pages.</p></section>
+</main>
+<footer>EduSearch · Учись понимать, а не зубрить</footer>
+<script src="app.js"></script>
+</body></html>

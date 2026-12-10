@@ -1,0 +1,4472 @@
+[
+  {
+    "id": "g1-math-1",
+    "grade": 1,
+    "subject": "math",
+    "title": "Счёт предметов",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-2",
+    "grade": 1,
+    "subject": "math",
+    "title": "Числа от 1 до 10",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-3",
+    "grade": 1,
+    "subject": "math",
+    "title": "Числа от 11 до 20",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-4",
+    "grade": 1,
+    "subject": "math",
+    "title": "Сложение и вычитание",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-5",
+    "grade": 1,
+    "subject": "math",
+    "title": "Сравнение чисел",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-6",
+    "grade": 1,
+    "subject": "math",
+    "title": "Задачи на сложение и вычитание",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-7",
+    "grade": 1,
+    "subject": "math",
+    "title": "Длина и единицы измерения",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-math-8",
+    "grade": 1,
+    "subject": "math",
+    "title": "Геометрические фигуры",
+    "summary": "Школьная тема по предмету «Математика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-1",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Звуки и буквы",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-2",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Гласные и согласные звуки",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-3",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Алфавит",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-4",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Слоги",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-5",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Ударение",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-6",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Перенос слов",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-7",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Большая буква в именах",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-russian-8",
+    "grade": 1,
+    "subject": "russian",
+    "title": "Предложение и текст",
+    "summary": "Школьная тема по предмету «Русский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-literature-1",
+    "grade": 1,
+    "subject": "literature",
+    "title": "Сказки",
+    "summary": "Школьная тема по предмету «Литература», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-literature-2",
+    "grade": 1,
+    "subject": "literature",
+    "title": "Загадки и пословицы",
+    "summary": "Школьная тема по предмету «Литература», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-literature-3",
+    "grade": 1,
+    "subject": "literature",
+    "title": "Русские народные сказки",
+    "summary": "Школьная тема по предмету «Литература», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-literature-4",
+    "grade": 1,
+    "subject": "literature",
+    "title": "Стихи для детей",
+    "summary": "Школьная тема по предмету «Литература», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-literature-5",
+    "grade": 1,
+    "subject": "literature",
+    "title": "Рассказы о природе",
+    "summary": "Школьная тема по предмету «Литература», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-english-1",
+    "grade": 1,
+    "subject": "english",
+    "title": "Приветствие и знакомство",
+    "summary": "Школьная тема по предмету «Английский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-english-2",
+    "grade": 1,
+    "subject": "english",
+    "title": "Цвета",
+    "summary": "Школьная тема по предмету «Английский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-english-3",
+    "grade": 1,
+    "subject": "english",
+    "title": "Числа",
+    "summary": "Школьная тема по предмету «Английский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-english-4",
+    "grade": 1,
+    "subject": "english",
+    "title": "Семья",
+    "summary": "Школьная тема по предмету «Английский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-english-5",
+    "grade": 1,
+    "subject": "english",
+    "title": "Игрушки и школьные принадлежности",
+    "summary": "Школьная тема по предмету «Английский язык», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-informatics-1",
+    "grade": 1,
+    "subject": "informatics",
+    "title": "Что такое информация",
+    "summary": "Школьная тема по предмету «Информатика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-informatics-2",
+    "grade": 1,
+    "subject": "informatics",
+    "title": "Компьютер и его основные части",
+    "summary": "Школьная тема по предмету «Информатика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g1-informatics-3",
+    "grade": 1,
+    "subject": "informatics",
+    "title": "Правила безопасной работы за компьютером",
+    "summary": "Школьная тема по предмету «Информатика», 1 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-1",
+    "grade": 2,
+    "subject": "math",
+    "title": "Числа до 100",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-2",
+    "grade": 2,
+    "subject": "math",
+    "title": "Десятки и единицы",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-3",
+    "grade": 2,
+    "subject": "math",
+    "title": "Табличное сложение и вычитание",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-4",
+    "grade": 2,
+    "subject": "math",
+    "title": "Умножение как сложение одинаковых слагаемых",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-5",
+    "grade": 2,
+    "subject": "math",
+    "title": "Деление на равные части",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-6",
+    "grade": 2,
+    "subject": "math",
+    "title": "Таблица умножения",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-7",
+    "grade": 2,
+    "subject": "math",
+    "title": "Периметр многоугольника",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-math-8",
+    "grade": 2,
+    "subject": "math",
+    "title": "Уравнения простого вида",
+    "summary": "Школьная тема по предмету «Математика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-1",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Корень слова",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-2",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Однокоренные слова",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-3",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Части речи: имя существительное",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-4",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Имя прилагательное",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-5",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Глагол",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-6",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Парные согласные",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-7",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Безударные гласные в корне",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-russian-8",
+    "grade": 2,
+    "subject": "russian",
+    "title": "Разделительный мягкий знак",
+    "summary": "Школьная тема по предмету «Русский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-literature-1",
+    "grade": 2,
+    "subject": "literature",
+    "title": "Басня",
+    "summary": "Школьная тема по предмету «Литература», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-literature-2",
+    "grade": 2,
+    "subject": "literature",
+    "title": "Авторская сказка",
+    "summary": "Школьная тема по предмету «Литература», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-literature-3",
+    "grade": 2,
+    "subject": "literature",
+    "title": "Рассказы о детях",
+    "summary": "Школьная тема по предмету «Литература», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-literature-4",
+    "grade": 2,
+    "subject": "literature",
+    "title": "Стихотворение и рифма",
+    "summary": "Школьная тема по предмету «Литература», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-english-1",
+    "grade": 2,
+    "subject": "english",
+    "title": "Множественное число существительных",
+    "summary": "Школьная тема по предмету «Английский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-english-2",
+    "grade": 2,
+    "subject": "english",
+    "title": "Глагол to be",
+    "summary": "Школьная тема по предмету «Английский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-english-3",
+    "grade": 2,
+    "subject": "english",
+    "title": "Местоимения",
+    "summary": "Школьная тема по предмету «Английский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-english-4",
+    "grade": 2,
+    "subject": "english",
+    "title": "Еда и напитки",
+    "summary": "Школьная тема по предмету «Английский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-english-5",
+    "grade": 2,
+    "subject": "english",
+    "title": "Дом и комнаты",
+    "summary": "Школьная тема по предмету «Английский язык», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-informatics-1",
+    "grade": 2,
+    "subject": "informatics",
+    "title": "Информация и её виды",
+    "summary": "Школьная тема по предмету «Информатика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-informatics-2",
+    "grade": 2,
+    "subject": "informatics",
+    "title": "Устройства ввода и вывода",
+    "summary": "Школьная тема по предмету «Информатика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g2-informatics-3",
+    "grade": 2,
+    "subject": "informatics",
+    "title": "Последовательность действий",
+    "summary": "Школьная тема по предмету «Информатика», 2 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-1",
+    "grade": 3,
+    "subject": "math",
+    "title": "Числа до 1000",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-2",
+    "grade": 3,
+    "subject": "math",
+    "title": "Письменное сложение и вычитание",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-3",
+    "grade": 3,
+    "subject": "math",
+    "title": "Умножение и деление",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-4",
+    "grade": 3,
+    "subject": "math",
+    "title": "Порядок действий",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-5",
+    "grade": 3,
+    "subject": "math",
+    "title": "Умножение и деление на 10 и 100",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-6",
+    "grade": 3,
+    "subject": "math",
+    "title": "Доли и дроби: начальное представление",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-7",
+    "grade": 3,
+    "subject": "math",
+    "title": "Площадь прямоугольника",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-math-8",
+    "grade": 3,
+    "subject": "math",
+    "title": "Решение составных задач",
+    "summary": "Школьная тема по предмету «Математика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-1",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Состав слова: приставка, корень, суффикс, окончание",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-2",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Имя существительное: род и число",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-3",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Падежи имени существительного",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-4",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Имя прилагательное",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-5",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Глагол и его времена",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-6",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Мягкий знак после шипящих",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-russian-7",
+    "grade": 3,
+    "subject": "russian",
+    "title": "Разбор предложения",
+    "summary": "Школьная тема по предмету «Русский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-literature-1",
+    "grade": 3,
+    "subject": "literature",
+    "title": "Былина",
+    "summary": "Школьная тема по предмету «Литература», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-literature-2",
+    "grade": 3,
+    "subject": "literature",
+    "title": "Басни И. А. Крылова",
+    "summary": "Школьная тема по предмету «Литература», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-literature-3",
+    "grade": 3,
+    "subject": "literature",
+    "title": "Произведения о природе",
+    "summary": "Школьная тема по предмету «Литература», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-literature-4",
+    "grade": 3,
+    "subject": "literature",
+    "title": "Главная мысль произведения",
+    "summary": "Школьная тема по предмету «Литература», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-english-1",
+    "grade": 3,
+    "subject": "english",
+    "title": "Present Simple",
+    "summary": "Школьная тема по предмету «Английский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-english-2",
+    "grade": 3,
+    "subject": "english",
+    "title": "Have got / has got",
+    "summary": "Школьная тема по предмету «Английский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-english-3",
+    "grade": 3,
+    "subject": "english",
+    "title": "There is / There are",
+    "summary": "Школьная тема по предмету «Английский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-english-4",
+    "grade": 3,
+    "subject": "english",
+    "title": "Предлоги места",
+    "summary": "Школьная тема по предмету «Английский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-english-5",
+    "grade": 3,
+    "subject": "english",
+    "title": "Повседневные занятия",
+    "summary": "Школьная тема по предмету «Английский язык», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-informatics-1",
+    "grade": 3,
+    "subject": "informatics",
+    "title": "Кодирование информации",
+    "summary": "Школьная тема по предмету «Информатика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-informatics-2",
+    "grade": 3,
+    "subject": "informatics",
+    "title": "Алгоритмы и исполнители",
+    "summary": "Школьная тема по предмету «Информатика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-informatics-3",
+    "grade": 3,
+    "subject": "informatics",
+    "title": "Файлы и папки",
+    "summary": "Школьная тема по предмету «Информатика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g3-informatics-4",
+    "grade": 3,
+    "subject": "informatics",
+    "title": "Графическая информация",
+    "summary": "Школьная тема по предмету «Информатика», 3 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-1",
+    "grade": 4,
+    "subject": "math",
+    "title": "Многозначные числа",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-2",
+    "grade": 4,
+    "subject": "math",
+    "title": "Письменные алгоритмы вычислений",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-3",
+    "grade": 4,
+    "subject": "math",
+    "title": "Деление с остатком",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-4",
+    "grade": 4,
+    "subject": "math",
+    "title": "Дроби и сравнение дробей",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-5",
+    "grade": 4,
+    "subject": "math",
+    "title": "Доли и нахождение части числа",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-6",
+    "grade": 4,
+    "subject": "math",
+    "title": "Скорость, время и расстояние",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-7",
+    "grade": 4,
+    "subject": "math",
+    "title": "Площадь и периметр",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-math-8",
+    "grade": 4,
+    "subject": "math",
+    "title": "Уравнения",
+    "summary": "Школьная тема по предмету «Математика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-1",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Склонение имён существительных",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-2",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Три склонения существительных",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-3",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Падежные окончания",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-4",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Местоимение",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-5",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Наречие: знакомство",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-6",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Спряжение глаголов: начальное представление",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-russian-7",
+    "grade": 4,
+    "subject": "russian",
+    "title": "Однородные члены предложения",
+    "summary": "Школьная тема по предмету «Русский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-literature-1",
+    "grade": 4,
+    "subject": "literature",
+    "title": "Летописи и исторические рассказы",
+    "summary": "Школьная тема по предмету «Литература», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-literature-2",
+    "grade": 4,
+    "subject": "literature",
+    "title": "Повести и рассказы",
+    "summary": "Школьная тема по предмету «Литература», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-literature-3",
+    "grade": 4,
+    "subject": "literature",
+    "title": "Сравнение героев",
+    "summary": "Школьная тема по предмету «Литература», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-literature-4",
+    "grade": 4,
+    "subject": "literature",
+    "title": "Средства художественной выразительности",
+    "summary": "Школьная тема по предмету «Литература», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-english-1",
+    "grade": 4,
+    "subject": "english",
+    "title": "Present Continuous",
+    "summary": "Школьная тема по предмету «Английский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-english-2",
+    "grade": 4,
+    "subject": "english",
+    "title": "Past Simple: знакомство",
+    "summary": "Школьная тема по предмету «Английский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-english-3",
+    "grade": 4,
+    "subject": "english",
+    "title": "Степени сравнения прилагательных",
+    "summary": "Школьная тема по предмету «Английский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-english-4",
+    "grade": 4,
+    "subject": "english",
+    "title": "Модальный глагол can",
+    "summary": "Школьная тема по предмету «Английский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-english-5",
+    "grade": 4,
+    "subject": "english",
+    "title": "Покупки и путешествия",
+    "summary": "Школьная тема по предмету «Английский язык», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-informatics-1",
+    "grade": 4,
+    "subject": "informatics",
+    "title": "Текстовая информация",
+    "summary": "Школьная тема по предмету «Информатика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-informatics-2",
+    "grade": 4,
+    "subject": "informatics",
+    "title": "Таблицы и диаграммы",
+    "summary": "Школьная тема по предмету «Информатика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-informatics-3",
+    "grade": 4,
+    "subject": "informatics",
+    "title": "Компьютерные сети: первое знакомство",
+    "summary": "Школьная тема по предмету «Информатика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g4-informatics-4",
+    "grade": 4,
+    "subject": "informatics",
+    "title": "Алгоритмы с ветвлением",
+    "summary": "Школьная тема по предмету «Информатика», 4 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-1",
+    "grade": 5,
+    "subject": "math",
+    "title": "Натуральные числа",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-2",
+    "grade": 5,
+    "subject": "math",
+    "title": "Действия с натуральными числами",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-3",
+    "grade": 5,
+    "subject": "math",
+    "title": "Делимость чисел",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-4",
+    "grade": 5,
+    "subject": "math",
+    "title": "Обыкновенные дроби",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-5",
+    "grade": 5,
+    "subject": "math",
+    "title": "Десятичные дроби",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-6",
+    "grade": 5,
+    "subject": "math",
+    "title": "Проценты: начальное изучение",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-7",
+    "grade": 5,
+    "subject": "math",
+    "title": "Углы и измерение углов",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-math-8",
+    "grade": 5,
+    "subject": "math",
+    "title": "Площадь прямоугольника и объём",
+    "summary": "Школьная тема по предмету «Математика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-1",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Морфемика и словообразование",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-2",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Самостоятельные и служебные части речи",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-3",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Имя существительное",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-4",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Имя прилагательное",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-5",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Глагол",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-6",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Синтаксис и пунктуация",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-7",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Простое предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-russian-8",
+    "grade": 5,
+    "subject": "russian",
+    "title": "Прямая речь и диалог",
+    "summary": "Школьная тема по предмету «Русский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-literature-1",
+    "grade": 5,
+    "subject": "literature",
+    "title": "Фольклор",
+    "summary": "Школьная тема по предмету «Литература», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-literature-2",
+    "grade": 5,
+    "subject": "literature",
+    "title": "Мифы и легенды",
+    "summary": "Школьная тема по предмету «Литература», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-literature-3",
+    "grade": 5,
+    "subject": "literature",
+    "title": "Литературная сказка",
+    "summary": "Школьная тема по предмету «Литература», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-literature-4",
+    "grade": 5,
+    "subject": "literature",
+    "title": "Басня",
+    "summary": "Школьная тема по предмету «Литература», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-literature-5",
+    "grade": 5,
+    "subject": "literature",
+    "title": "Тема и идея произведения",
+    "summary": "Школьная тема по предмету «Литература», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-1",
+    "grade": 5,
+    "subject": "english",
+    "title": "Present Simple и Present Continuous",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-2",
+    "grade": 5,
+    "subject": "english",
+    "title": "Past Simple",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-3",
+    "grade": 5,
+    "subject": "english",
+    "title": "Исчисляемые и неисчисляемые существительные",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-4",
+    "grade": 5,
+    "subject": "english",
+    "title": "Артикли a/an/the",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-5",
+    "grade": 5,
+    "subject": "english",
+    "title": "Модальные глаголы",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-english-6",
+    "grade": 5,
+    "subject": "english",
+    "title": "Описание человека и места",
+    "summary": "Школьная тема по предмету «Английский язык», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-history-1",
+    "grade": 5,
+    "subject": "history",
+    "title": "История как наука",
+    "summary": "Школьная тема по предмету «История», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-history-2",
+    "grade": 5,
+    "subject": "history",
+    "title": "Первобытный мир",
+    "summary": "Школьная тема по предмету «История», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-history-3",
+    "grade": 5,
+    "subject": "history",
+    "title": "Древний Египет",
+    "summary": "Школьная тема по предмету «История», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-history-4",
+    "grade": 5,
+    "subject": "history",
+    "title": "Древняя Греция",
+    "summary": "Школьная тема по предмету «История», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-history-5",
+    "grade": 5,
+    "subject": "history",
+    "title": "Древний Рим",
+    "summary": "Школьная тема по предмету «История», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-biology-1",
+    "grade": 5,
+    "subject": "biology",
+    "title": "Биология как наука",
+    "summary": "Школьная тема по предмету «Биология», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-biology-2",
+    "grade": 5,
+    "subject": "biology",
+    "title": "Признаки живых организмов",
+    "summary": "Школьная тема по предмету «Биология», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-biology-3",
+    "grade": 5,
+    "subject": "biology",
+    "title": "Клетка: первое знакомство",
+    "summary": "Школьная тема по предмету «Биология», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-biology-4",
+    "grade": 5,
+    "subject": "biology",
+    "title": "Разнообразие организмов",
+    "summary": "Школьная тема по предмету «Биология», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-biology-5",
+    "grade": 5,
+    "subject": "biology",
+    "title": "Среды обитания",
+    "summary": "Школьная тема по предмету «Биология», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-geography-1",
+    "grade": 5,
+    "subject": "geography",
+    "title": "Что изучает география",
+    "summary": "Школьная тема по предмету «География», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-geography-2",
+    "grade": 5,
+    "subject": "geography",
+    "title": "Земля и её изображение",
+    "summary": "Школьная тема по предмету «География», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-geography-3",
+    "grade": 5,
+    "subject": "geography",
+    "title": "Глобус и географическая карта",
+    "summary": "Школьная тема по предмету «География», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-geography-4",
+    "grade": 5,
+    "subject": "geography",
+    "title": "План местности",
+    "summary": "Школьная тема по предмету «География», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-geography-5",
+    "grade": 5,
+    "subject": "geography",
+    "title": "Литосфера, гидросфера, атмосфера и биосфера",
+    "summary": "Школьная тема по предмету «География», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-informatics-1",
+    "grade": 5,
+    "subject": "informatics",
+    "title": "Информация и информационные процессы",
+    "summary": "Школьная тема по предмету «Информатика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-informatics-2",
+    "grade": 5,
+    "subject": "informatics",
+    "title": "Компьютер как система",
+    "summary": "Школьная тема по предмету «Информатика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-informatics-3",
+    "grade": 5,
+    "subject": "informatics",
+    "title": "Файловая система",
+    "summary": "Школьная тема по предмету «Информатика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-informatics-4",
+    "grade": 5,
+    "subject": "informatics",
+    "title": "Текстовый редактор",
+    "summary": "Школьная тема по предмету «Информатика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g5-informatics-5",
+    "grade": 5,
+    "subject": "informatics",
+    "title": "Алгоритмы и исполнители",
+    "summary": "Школьная тема по предмету «Информатика», 5 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-1",
+    "grade": 6,
+    "subject": "math",
+    "title": "Отношения и пропорции",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-2",
+    "grade": 6,
+    "subject": "math",
+    "title": "Положительные и отрицательные числа",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-3",
+    "grade": 6,
+    "subject": "math",
+    "title": "Координатная прямая",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-4",
+    "grade": 6,
+    "subject": "math",
+    "title": "Рациональные числа",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-5",
+    "grade": 6,
+    "subject": "math",
+    "title": "Раскрытие скобок",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-6",
+    "grade": 6,
+    "subject": "math",
+    "title": "Подобные слагаемые",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-7",
+    "grade": 6,
+    "subject": "math",
+    "title": "Окружность и круг",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-math-8",
+    "grade": 6,
+    "subject": "math",
+    "title": "Координатная плоскость",
+    "summary": "Школьная тема по предмету «Математика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-1",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Имя числительное",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-2",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Местоимение",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-3",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Глагол: виды и наклонения",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-4",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Причастие: знакомство",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-5",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Наречие",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-6",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Разряды местоимений",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-russian-7",
+    "grade": 6,
+    "subject": "russian",
+    "title": "Правописание НЕ с разными частями речи",
+    "summary": "Школьная тема по предмету «Русский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-literature-1",
+    "grade": 6,
+    "subject": "literature",
+    "title": "Мифы народов мира",
+    "summary": "Школьная тема по предмету «Литература», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-literature-2",
+    "grade": 6,
+    "subject": "literature",
+    "title": "Героический эпос",
+    "summary": "Школьная тема по предмету «Литература», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-literature-3",
+    "grade": 6,
+    "subject": "literature",
+    "title": "Баллада",
+    "summary": "Школьная тема по предмету «Литература», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-literature-4",
+    "grade": 6,
+    "subject": "literature",
+    "title": "Лирический герой",
+    "summary": "Школьная тема по предмету «Литература», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-literature-5",
+    "grade": 6,
+    "subject": "literature",
+    "title": "Композиция произведения",
+    "summary": "Школьная тема по предмету «Литература», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-1",
+    "grade": 6,
+    "subject": "english",
+    "title": "Past Continuous",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-2",
+    "grade": 6,
+    "subject": "english",
+    "title": "Future Simple",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-3",
+    "grade": 6,
+    "subject": "english",
+    "title": "Present Perfect: знакомство",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-4",
+    "grade": 6,
+    "subject": "english",
+    "title": "Степени сравнения",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-5",
+    "grade": 6,
+    "subject": "english",
+    "title": "Условные предложения: начальный уровень",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-english-6",
+    "grade": 6,
+    "subject": "english",
+    "title": "Письмо и описание событий",
+    "summary": "Школьная тема по предмету «Английский язык», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-1",
+    "grade": 6,
+    "subject": "history",
+    "title": "Древний мир: основные цивилизации",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-2",
+    "grade": 6,
+    "subject": "history",
+    "title": "Средневековье",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-3",
+    "grade": 6,
+    "subject": "history",
+    "title": "Византийская империя",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-4",
+    "grade": 6,
+    "subject": "history",
+    "title": "Арабский халифат",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-5",
+    "grade": 6,
+    "subject": "history",
+    "title": "Средневековая Европа",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-history-6",
+    "grade": 6,
+    "subject": "history",
+    "title": "Древняя Русь",
+    "summary": "Школьная тема по предмету «История», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-biology-1",
+    "grade": 6,
+    "subject": "biology",
+    "title": "Строение клетки",
+    "summary": "Школьная тема по предмету «Биология», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-biology-2",
+    "grade": 6,
+    "subject": "biology",
+    "title": "Бактерии и грибы",
+    "summary": "Школьная тема по предмету «Биология», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-biology-3",
+    "grade": 6,
+    "subject": "biology",
+    "title": "Растения и их органы",
+    "summary": "Школьная тема по предмету «Биология», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-biology-4",
+    "grade": 6,
+    "subject": "biology",
+    "title": "Фотосинтез",
+    "summary": "Школьная тема по предмету «Биология», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-biology-5",
+    "grade": 6,
+    "subject": "biology",
+    "title": "Размножение растений",
+    "summary": "Школьная тема по предмету «Биология», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-geography-1",
+    "grade": 6,
+    "subject": "geography",
+    "title": "Литосфера и рельеф",
+    "summary": "Школьная тема по предмету «География», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-geography-2",
+    "grade": 6,
+    "subject": "geography",
+    "title": "Атмосфера и погода",
+    "summary": "Школьная тема по предмету «География», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-geography-3",
+    "grade": 6,
+    "subject": "geography",
+    "title": "Гидросфера",
+    "summary": "Школьная тема по предмету «География», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-geography-4",
+    "grade": 6,
+    "subject": "geography",
+    "title": "Природные зоны",
+    "summary": "Школьная тема по предмету «География», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-geography-5",
+    "grade": 6,
+    "subject": "geography",
+    "title": "Население Земли",
+    "summary": "Школьная тема по предмету «География», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-informatics-1",
+    "grade": 6,
+    "subject": "informatics",
+    "title": "Кодирование текстовой информации",
+    "summary": "Школьная тема по предмету «Информатика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-informatics-2",
+    "grade": 6,
+    "subject": "informatics",
+    "title": "Компьютерная графика",
+    "summary": "Школьная тема по предмету «Информатика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-informatics-3",
+    "grade": 6,
+    "subject": "informatics",
+    "title": "Электронные таблицы: основы",
+    "summary": "Школьная тема по предмету «Информатика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-informatics-4",
+    "grade": 6,
+    "subject": "informatics",
+    "title": "Логические операции",
+    "summary": "Школьная тема по предмету «Информатика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g6-informatics-5",
+    "grade": 6,
+    "subject": "informatics",
+    "title": "Основы программирования",
+    "summary": "Школьная тема по предмету «Информатика», 6 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-1",
+    "grade": 7,
+    "subject": "math",
+    "title": "Степень с натуральным показателем",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-2",
+    "grade": 7,
+    "subject": "math",
+    "title": "Одночлены и многочлены",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-3",
+    "grade": 7,
+    "subject": "math",
+    "title": "Формулы сокращённого умножения",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-4",
+    "grade": 7,
+    "subject": "math",
+    "title": "Линейное уравнение",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-5",
+    "grade": 7,
+    "subject": "math",
+    "title": "Системы линейных уравнений",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-6",
+    "grade": 7,
+    "subject": "math",
+    "title": "Функция и график",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-7",
+    "grade": 7,
+    "subject": "math",
+    "title": "Начальные геометрические сведения",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-math-8",
+    "grade": 7,
+    "subject": "math",
+    "title": "Треугольники и их свойства",
+    "summary": "Школьная тема по предмету «Математика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-1",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Причастие",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-2",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Причастный оборот",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": {
+      "summary": "Причастие с зависимыми словами.",
+      "explanation": "Причастный оборот — это причастие вместе с зависимыми от него словами. В предложении он обычно относится к существительному и отвечает на вопрос «какой?».",
+      "analogy": "Слово «дом» можно уточнить: «дом, построенный у реки». Слова «построенный у реки» вместе образуют причастный оборот.",
+      "rule": "Дом, построенный у реки, был старым. Если оборот стоит после определяемого слова, он обычно выделяется запятыми.",
+      "example": "«Книга, лежащая на столе, моя». Определяемое слово — «книга», причастный оборот — «лежащая на столе».",
+      "mistake": "Сначала найди причастие, затем задай от него вопросы к зависимым словам.",
+      "question": "Где причастный оборот?",
+      "answers": [
+        "Очень красивый",
+        "Написанное вчера письмо",
+        "Быстро бежать"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "g7-russian-3",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Деепричастие",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-4",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Деепричастный оборот",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-5",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Наречие",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-6",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Предлог",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-7",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Союз",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-russian-8",
+    "grade": 7,
+    "subject": "russian",
+    "title": "Частица",
+    "summary": "Школьная тема по предмету «Русский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-literature-1",
+    "grade": 7,
+    "subject": "literature",
+    "title": "Древнерусская литература",
+    "summary": "Школьная тема по предмету «Литература», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-literature-2",
+    "grade": 7,
+    "subject": "literature",
+    "title": "Произведения А. С. Пушкина",
+    "summary": "Школьная тема по предмету «Литература», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-literature-3",
+    "grade": 7,
+    "subject": "literature",
+    "title": "Произведения М. Ю. Лермонтова",
+    "summary": "Школьная тема по предмету «Литература», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-literature-4",
+    "grade": 7,
+    "subject": "literature",
+    "title": "Комедия и драма",
+    "summary": "Школьная тема по предмету «Литература», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-literature-5",
+    "grade": 7,
+    "subject": "literature",
+    "title": "Характеристика литературного героя",
+    "summary": "Школьная тема по предмету «Литература», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-english-1",
+    "grade": 7,
+    "subject": "english",
+    "title": "Present Perfect",
+    "summary": "Школьная тема по предмету «Английский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-english-2",
+    "grade": 7,
+    "subject": "english",
+    "title": "Past Simple vs Present Perfect",
+    "summary": "Школьная тема по предмету «Английский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-english-3",
+    "grade": 7,
+    "subject": "english",
+    "title": "Passive Voice: основы",
+    "summary": "Школьная тема по предмету «Английский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-english-4",
+    "grade": 7,
+    "subject": "english",
+    "title": "Reported Speech: основы",
+    "summary": "Школьная тема по предмету «Английский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-english-5",
+    "grade": 7,
+    "subject": "english",
+    "title": "Инфинитив и герундий: знакомство",
+    "summary": "Школьная тема по предмету «Английский язык», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-1",
+    "grade": 7,
+    "subject": "history",
+    "title": "Русь в IX–XII веках",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-2",
+    "grade": 7,
+    "subject": "history",
+    "title": "Раздробленность Руси",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-3",
+    "grade": 7,
+    "subject": "history",
+    "title": "Монгольское нашествие",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-4",
+    "grade": 7,
+    "subject": "history",
+    "title": "Объединение русских земель",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-5",
+    "grade": 7,
+    "subject": "history",
+    "title": "Европа в Средние века",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-history-6",
+    "grade": 7,
+    "subject": "history",
+    "title": "Эпоха Возрождения",
+    "summary": "Школьная тема по предмету «История», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-biology-1",
+    "grade": 7,
+    "subject": "biology",
+    "title": "Беспозвоночные животные",
+    "summary": "Школьная тема по предмету «Биология», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-biology-2",
+    "grade": 7,
+    "subject": "biology",
+    "title": "Позвоночные животные",
+    "summary": "Школьная тема по предмету «Биология», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-biology-3",
+    "grade": 7,
+    "subject": "biology",
+    "title": "Основные системы органов животных",
+    "summary": "Школьная тема по предмету «Биология», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-biology-4",
+    "grade": 7,
+    "subject": "biology",
+    "title": "Среда обитания и приспособления",
+    "summary": "Школьная тема по предмету «Биология», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-biology-5",
+    "grade": 7,
+    "subject": "biology",
+    "title": "Экосистемы",
+    "summary": "Школьная тема по предмету «Биология», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-1",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Физика и методы исследования",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-2",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Механическое движение",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-3",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Скорость",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-4",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Плотность вещества",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-5",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Сила и явление инерции",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-physics-6",
+    "grade": 7,
+    "subject": "physics",
+    "title": "Давление твёрдых тел, жидкостей и газов",
+    "summary": "Школьная тема по предмету «Физика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-1",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Материки и океаны",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-2",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Африка",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-3",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Австралия и Океания",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-4",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Антарктида",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-5",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Южная и Северная Америка",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-geography-6",
+    "grade": 7,
+    "subject": "geography",
+    "title": "Евразия",
+    "summary": "Школьная тема по предмету «География», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-informatics-1",
+    "grade": 7,
+    "subject": "informatics",
+    "title": "Алгоритмы и программы",
+    "summary": "Школьная тема по предмету «Информатика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-informatics-2",
+    "grade": 7,
+    "subject": "informatics",
+    "title": "Язык программирования: основы",
+    "summary": "Школьная тема по предмету «Информатика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-informatics-3",
+    "grade": 7,
+    "subject": "informatics",
+    "title": "Условия и циклы",
+    "summary": "Школьная тема по предмету «Информатика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-informatics-4",
+    "grade": 7,
+    "subject": "informatics",
+    "title": "Моделирование",
+    "summary": "Школьная тема по предмету «Информатика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g7-informatics-5",
+    "grade": 7,
+    "subject": "informatics",
+    "title": "Компьютерные сети и интернет",
+    "summary": "Школьная тема по предмету «Информатика», 7 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-1",
+    "grade": 8,
+    "subject": "math",
+    "title": "Рациональные дроби",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-2",
+    "grade": 8,
+    "subject": "math",
+    "title": "Квадратные корни",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-3",
+    "grade": 8,
+    "subject": "math",
+    "title": "Действительные числа",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-4",
+    "grade": 8,
+    "subject": "math",
+    "title": "Квадратные уравнения",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": {
+      "summary": "Уравнения, в которых старшая степень неизвестной равна двум.",
+      "explanation": "Квадратное уравнение имеет вид ax² + bx + c = 0, где a не равно нулю. Для решения часто используют дискриминант.",
+      "analogy": "Это задача на поиск числа, которое подходит сразу под несколько условий. Дискриминант заранее подсказывает, сколько действительных корней получится.",
+      "rule": "D = b² − 4ac;   x = (−b ± √D) / 2a",
+      "example": "x² − 5x + 6 = 0. D = 25 − 24 = 1. Корни: (5 − 1)/2 = 2 и (5 + 1)/2 = 3.",
+      "mistake": "Не теряй знаки коэффициентов при подстановке в дискриминант.",
+      "question": "Как называется выражение b² − 4ac?",
+      "answers": [
+        "Корень",
+        "Дискриминант",
+        "Коэффициент"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "g8-math-5",
+    "grade": 8,
+    "subject": "math",
+    "title": "Теорема Виета",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": {
+      "summary": "Связь между корнями квадратного уравнения и его коэффициентами.",
+      "explanation": "Теорема Виета помогает найти корни квадратного уравнения по их сумме и произведению. Для уравнения x² + bx + c = 0 сумма корней равна −b, а произведение равно c.",
+      "analogy": "Представь, что нужно найти два числа, но тебе сообщили только их сумму и произведение. Эти две подсказки часто позволяют быстро догадаться, какие числа спрятаны.",
+      "rule": "x₁ + x₂ = −b;   x₁ · x₂ = c",
+      "example": "x² − 5x + 6 = 0. Нужно найти два числа с суммой 5 и произведением 6. Это 2 и 3. Ответ: x₁ = 2, x₂ = 3.",
+      "mistake": "Не забывай знак минус перед коэффициентом b в формуле суммы корней.",
+      "question": "Какие корни у x² − 7x + 12 = 0?",
+      "answers": [
+        "2 и 6",
+        "3 и 4",
+        "1 и 12"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "g8-math-6",
+    "grade": 8,
+    "subject": "math",
+    "title": "Неравенства",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-7",
+    "grade": 8,
+    "subject": "math",
+    "title": "Функция y = kx + b",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-8",
+    "grade": 8,
+    "subject": "math",
+    "title": "Четырёхугольники",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-math-9",
+    "grade": 8,
+    "subject": "math",
+    "title": "Теорема Пифагора",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": {
+      "summary": "Связь между сторонами прямоугольного треугольника.",
+      "explanation": "В прямоугольном треугольнике сумма квадратов катетов равна квадрату гипотенузы. Гипотенуза — сторона напротив прямого угла.",
+      "analogy": "Лестница, приставленная к стене, пол и стена образуют прямоугольный треугольник. Теорема помогает найти длину лестницы, если известны высота и расстояние от стены.",
+      "rule": "a² + b² = c²",
+      "example": "Катеты 3 см и 4 см. Тогда c² = 3² + 4² = 9 + 16 = 25, значит c = 5 см.",
+      "mistake": "Гипотенуза всегда самая длинная сторона и находится напротив прямого угла.",
+      "question": "Катеты равны 6 см и 8 см. Чему равна гипотенуза?",
+      "answers": [
+        "10 см",
+        "12 см",
+        "14 см"
+      ],
+      "correct": 0
+    }
+  },
+  {
+    "id": "g8-math-10",
+    "grade": 8,
+    "subject": "math",
+    "title": "Площади фигур",
+    "summary": "Школьная тема по предмету «Математика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-1",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Словосочетание",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-2",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Главные и второстепенные члены предложения",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-3",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Односоставные предложения",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-4",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Осложнённое предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-5",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Однородные члены",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-6",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Обособленные члены предложения",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-russian-7",
+    "grade": 8,
+    "subject": "russian",
+    "title": "Вводные слова и обращения",
+    "summary": "Школьная тема по предмету «Русский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-literature-1",
+    "grade": 8,
+    "subject": "literature",
+    "title": "Литература XVIII века",
+    "summary": "Школьная тема по предмету «Литература», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-literature-2",
+    "grade": 8,
+    "subject": "literature",
+    "title": "Комедия Д. И. Фонвизина «Недоросль»",
+    "summary": "Школьная тема по предмету «Литература», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-literature-3",
+    "grade": 8,
+    "subject": "literature",
+    "title": "Лирика М. Ю. Лермонтова",
+    "summary": "Школьная тема по предмету «Литература», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-literature-4",
+    "grade": 8,
+    "subject": "literature",
+    "title": "Н. В. Гоголь: повести",
+    "summary": "Школьная тема по предмету «Литература», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-literature-5",
+    "grade": 8,
+    "subject": "literature",
+    "title": "Анализ художественного текста",
+    "summary": "Школьная тема по предмету «Литература», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-1",
+    "grade": 8,
+    "subject": "english",
+    "title": "Пассивный залог",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-2",
+    "grade": 8,
+    "subject": "english",
+    "title": "Косвенная речь",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-3",
+    "grade": 8,
+    "subject": "english",
+    "title": "Условные предложения",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-4",
+    "grade": 8,
+    "subject": "english",
+    "title": "Причастия и инфинитивы",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-5",
+    "grade": 8,
+    "subject": "english",
+    "title": "Сложные предложения",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-english-6",
+    "grade": 8,
+    "subject": "english",
+    "title": "Эссе и аргументация",
+    "summary": "Школьная тема по предмету «Английский язык», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-1",
+    "grade": 8,
+    "subject": "history",
+    "title": "Россия в XVI веке",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-2",
+    "grade": 8,
+    "subject": "history",
+    "title": "Правление Ивана Грозного",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-3",
+    "grade": 8,
+    "subject": "history",
+    "title": "Смутное время",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-4",
+    "grade": 8,
+    "subject": "history",
+    "title": "Первые Романовы",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-5",
+    "grade": 8,
+    "subject": "history",
+    "title": "Европа в раннее Новое время",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-history-6",
+    "grade": 8,
+    "subject": "history",
+    "title": "Реформация",
+    "summary": "Школьная тема по предмету «История», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-1",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Организм человека",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-2",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Ткани и органы",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-3",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Опорно-двигательная система",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-4",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Кровь и кровообращение",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-5",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Дыхательная система",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-6",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Пищеварение",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-biology-7",
+    "grade": 8,
+    "subject": "biology",
+    "title": "Нервная система",
+    "summary": "Школьная тема по предмету «Биология», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-1",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Тепловые явления",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-2",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Внутренняя энергия",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-3",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Изменение агрегатных состояний",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-4",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Электризация тел",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-5",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Электрический ток",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-physics-6",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Закон Ома",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": {
+      "summary": "Закон, связывающий силу тока, напряжение и сопротивление.",
+      "explanation": "Сила тока на участке цепи равна напряжению на этом участке, делённому на сопротивление.",
+      "analogy": "Представь воду в трубе: напряжение похоже на давление, ток — на поток воды, а сопротивление — на то, насколько труба мешает потоку.",
+      "rule": "I = U / R",
+      "example": "Если U = 12 В, а R = 4 Ом, то I = 12 / 4 = 3 А.",
+      "mistake": "Проверяй единицы измерения: напряжение — в вольтах, сопротивление — в омах, ток — в амперах.",
+      "question": "U = 10 В, R = 2 Ом. Чему равен ток?",
+      "answers": [
+        "2 А",
+        "5 А",
+        "20 А"
+      ],
+      "correct": 1
+    }
+  },
+  {
+    "id": "g8-physics-7",
+    "grade": 8,
+    "subject": "physics",
+    "title": "Электрические цепи",
+    "summary": "Школьная тема по предмету «Физика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-1",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Первоначальные химические понятия",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-2",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Атомы и молекулы",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-3",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Химические формулы",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-4",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Валентность",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-5",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Кислород и оксиды",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-6",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Водород",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-chemistry-7",
+    "grade": 8,
+    "subject": "chemistry",
+    "title": "Вода и растворы",
+    "summary": "Школьная тема по предмету «Химия», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-1",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Природа России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-2",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Географическое положение России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-3",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Рельеф и полезные ископаемые России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-4",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Климат России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-5",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Внутренние воды России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-geography-6",
+    "grade": 8,
+    "subject": "geography",
+    "title": "Природные зоны России",
+    "summary": "Школьная тема по предмету «География», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-informatics-1",
+    "grade": 8,
+    "subject": "informatics",
+    "title": "Системы счисления",
+    "summary": "Школьная тема по предмету «Информатика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-informatics-2",
+    "grade": 8,
+    "subject": "informatics",
+    "title": "Логические выражения",
+    "summary": "Школьная тема по предмету «Информатика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-informatics-3",
+    "grade": 8,
+    "subject": "informatics",
+    "title": "Электронные таблицы",
+    "summary": "Школьная тема по предмету «Информатика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-informatics-4",
+    "grade": 8,
+    "subject": "informatics",
+    "title": "Основы алгоритмизации",
+    "summary": "Школьная тема по предмету «Информатика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g8-informatics-5",
+    "grade": 8,
+    "subject": "informatics",
+    "title": "Программирование с ветвлениями и циклами",
+    "summary": "Школьная тема по предмету «Информатика», 8 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-1",
+    "grade": 9,
+    "subject": "math",
+    "title": "Квадратичная функция",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-2",
+    "grade": 9,
+    "subject": "math",
+    "title": "Квадратные неравенства",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-3",
+    "grade": 9,
+    "subject": "math",
+    "title": "Арифметическая и геометрическая прогрессии",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-4",
+    "grade": 9,
+    "subject": "math",
+    "title": "Уравнения и системы уравнений",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-5",
+    "grade": 9,
+    "subject": "math",
+    "title": "Текстовые задачи",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-6",
+    "grade": 9,
+    "subject": "math",
+    "title": "Векторы",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-7",
+    "grade": 9,
+    "subject": "math",
+    "title": "Подобие треугольников",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-8",
+    "grade": 9,
+    "subject": "math",
+    "title": "Окружность и вписанные углы",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-math-9",
+    "grade": 9,
+    "subject": "math",
+    "title": "Теорема синусов и косинусов",
+    "summary": "Школьная тема по предмету «Математика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-1",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Сложное предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-2",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Сложносочинённое предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-3",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Сложноподчинённое предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-4",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Бессоюзное сложное предложение",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-5",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Сложные предложения с разными видами связи",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-russian-6",
+    "grade": 9,
+    "subject": "russian",
+    "title": "Сложные случаи пунктуации",
+    "summary": "Школьная тема по предмету «Русский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-1",
+    "grade": 9,
+    "subject": "literature",
+    "title": "Литература XIX века",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-2",
+    "grade": 9,
+    "subject": "literature",
+    "title": "А. С. Грибоедов «Горе от ума»",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-3",
+    "grade": 9,
+    "subject": "literature",
+    "title": "А. С. Пушкин «Евгений Онегин»",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-4",
+    "grade": 9,
+    "subject": "literature",
+    "title": "М. Ю. Лермонтов «Герой нашего времени»",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-5",
+    "grade": 9,
+    "subject": "literature",
+    "title": "Н. В. Гоголь «Мёртвые души»",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-literature-6",
+    "grade": 9,
+    "subject": "literature",
+    "title": "Литература XX века",
+    "summary": "Школьная тема по предмету «Литература», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-1",
+    "grade": 9,
+    "subject": "english",
+    "title": "Все основные времена английского языка",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-2",
+    "grade": 9,
+    "subject": "english",
+    "title": "Passive Voice",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-3",
+    "grade": 9,
+    "subject": "english",
+    "title": "Reported Speech",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-4",
+    "grade": 9,
+    "subject": "english",
+    "title": "Conditionals",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-5",
+    "grade": 9,
+    "subject": "english",
+    "title": "Модальные глаголы",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-english-6",
+    "grade": 9,
+    "subject": "english",
+    "title": "Подготовка к устной и письменной речи",
+    "summary": "Школьная тема по предмету «Английский язык», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-1",
+    "grade": 9,
+    "subject": "history",
+    "title": "Россия в XIX веке",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-2",
+    "grade": 9,
+    "subject": "history",
+    "title": "Отечественная война 1812 года",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-3",
+    "grade": 9,
+    "subject": "history",
+    "title": "Декабристы",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-4",
+    "grade": 9,
+    "subject": "history",
+    "title": "Великие реформы",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-5",
+    "grade": 9,
+    "subject": "history",
+    "title": "Индустриальное развитие",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-6",
+    "grade": 9,
+    "subject": "history",
+    "title": "Первая мировая война",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-history-7",
+    "grade": 9,
+    "subject": "history",
+    "title": "Революция 1917 года",
+    "summary": "Школьная тема по предмету «История», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-1",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Основы генетики",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-2",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Наследственность и изменчивость",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-3",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Эволюция",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-4",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Экология",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-5",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Биосфера",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-biology-6",
+    "grade": 9,
+    "subject": "biology",
+    "title": "Происхождение жизни",
+    "summary": "Школьная тема по предмету «Биология», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-1",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Механическое движение",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-2",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Законы Ньютона",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-3",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Работа и мощность",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-4",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Закон сохранения энергии",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-5",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Колебания и волны",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-6",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Световые явления",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-physics-7",
+    "grade": 9,
+    "subject": "physics",
+    "title": "Электромагнитные явления",
+    "summary": "Школьная тема по предмету «Физика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-1",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Периодический закон",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-2",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Строение атома",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-3",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Химическая связь",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-4",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Классы неорганических веществ",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-5",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Кислоты, основания и соли",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-6",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Химические реакции",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-chemistry-7",
+    "grade": 9,
+    "subject": "chemistry",
+    "title": "Растворы и массовая доля",
+    "summary": "Школьная тема по предмету «Химия», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-geography-1",
+    "grade": 9,
+    "subject": "geography",
+    "title": "Население России",
+    "summary": "Школьная тема по предмету «География», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-geography-2",
+    "grade": 9,
+    "subject": "geography",
+    "title": "Хозяйство России",
+    "summary": "Школьная тема по предмету «География», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-geography-3",
+    "grade": 9,
+    "subject": "geography",
+    "title": "Экономические районы России",
+    "summary": "Школьная тема по предмету «География», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-geography-4",
+    "grade": 9,
+    "subject": "geography",
+    "title": "Мировое хозяйство",
+    "summary": "Школьная тема по предмету «География», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-geography-5",
+    "grade": 9,
+    "subject": "geography",
+    "title": "Глобальные проблемы человечества",
+    "summary": "Школьная тема по предмету «География», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-1",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Информационные модели",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-2",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Логика и логические схемы",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-3",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Обработка числовой информации",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-4",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Основы программирования",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-5",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Базы данных",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-informatics-6",
+    "grade": 9,
+    "subject": "informatics",
+    "title": "Компьютерные сети и безопасность",
+    "summary": "Школьная тема по предмету «Информатика», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-1",
+    "grade": 9,
+    "subject": "social",
+    "title": "Человек и общество",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-2",
+    "grade": 9,
+    "subject": "social",
+    "title": "Социальные отношения",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-3",
+    "grade": 9,
+    "subject": "social",
+    "title": "Экономика и её роль",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-4",
+    "grade": 9,
+    "subject": "social",
+    "title": "Политика и власть",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-5",
+    "grade": 9,
+    "subject": "social",
+    "title": "Право и государство",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g9-social-6",
+    "grade": 9,
+    "subject": "social",
+    "title": "Права и обязанности граждан",
+    "summary": "Школьная тема по предмету «Обществознание», 9 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-1",
+    "grade": 10,
+    "subject": "math",
+    "title": "Действительные числа",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-2",
+    "grade": 10,
+    "subject": "math",
+    "title": "Степенная функция",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-3",
+    "grade": 10,
+    "subject": "math",
+    "title": "Показательные уравнения",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-4",
+    "grade": 10,
+    "subject": "math",
+    "title": "Логарифмы и логарифмическая функция",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-5",
+    "grade": 10,
+    "subject": "math",
+    "title": "Тригонометрические функции",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-6",
+    "grade": 10,
+    "subject": "math",
+    "title": "Тригонометрические уравнения",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-7",
+    "grade": 10,
+    "subject": "math",
+    "title": "Производная: введение",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-8",
+    "grade": 10,
+    "subject": "math",
+    "title": "Аксиомы стереометрии",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-math-9",
+    "grade": 10,
+    "subject": "math",
+    "title": "Параллельность в пространстве",
+    "summary": "Школьная тема по предмету «Математика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-1",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Нормы современного русского литературного языка",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-2",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Орфоэпические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-3",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Лексические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-4",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Морфологические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-5",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Синтаксические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-russian-6",
+    "grade": 10,
+    "subject": "russian",
+    "title": "Функциональные стили речи",
+    "summary": "Школьная тема по предмету «Русский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-1",
+    "grade": 10,
+    "subject": "literature",
+    "title": "Литература первой половины XIX века",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-2",
+    "grade": 10,
+    "subject": "literature",
+    "title": "А. С. Пушкин",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-3",
+    "grade": 10,
+    "subject": "literature",
+    "title": "М. Ю. Лермонтов",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-4",
+    "grade": 10,
+    "subject": "literature",
+    "title": "Н. В. Гоголь",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-5",
+    "grade": 10,
+    "subject": "literature",
+    "title": "Литература второй половины XIX века",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-6",
+    "grade": 10,
+    "subject": "literature",
+    "title": "И. С. Тургенев",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-7",
+    "grade": 10,
+    "subject": "literature",
+    "title": "Ф. М. Достоевский",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-literature-8",
+    "grade": 10,
+    "subject": "literature",
+    "title": "Л. Н. Толстой",
+    "summary": "Школьная тема по предмету «Литература», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-1",
+    "grade": 10,
+    "subject": "english",
+    "title": "Сложные грамматические конструкции",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-2",
+    "grade": 10,
+    "subject": "english",
+    "title": "Perfect и Continuous формы",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-3",
+    "grade": 10,
+    "subject": "english",
+    "title": "Условные предложения всех типов",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-4",
+    "grade": 10,
+    "subject": "english",
+    "title": "Согласование времён",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-5",
+    "grade": 10,
+    "subject": "english",
+    "title": "Академическое письмо",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-english-6",
+    "grade": 10,
+    "subject": "english",
+    "title": "Аудирование и аргументация",
+    "summary": "Школьная тема по предмету «Английский язык», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-1",
+    "grade": 10,
+    "subject": "history",
+    "title": "Россия в начале XX века",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-2",
+    "grade": 10,
+    "subject": "history",
+    "title": "Первая мировая война",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-3",
+    "grade": 10,
+    "subject": "history",
+    "title": "Революции 1917 года",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-4",
+    "grade": 10,
+    "subject": "history",
+    "title": "Гражданская война",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-5",
+    "grade": 10,
+    "subject": "history",
+    "title": "СССР в 1920–1930-е годы",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-history-6",
+    "grade": 10,
+    "subject": "history",
+    "title": "Международные отношения между мировыми войнами",
+    "summary": "Школьная тема по предмету «История», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-1",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Клеточная теория",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-2",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Биохимия клетки",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-3",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Обмен веществ",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-4",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Деление клетки",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-5",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Размножение и развитие организмов",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-biology-6",
+    "grade": 10,
+    "subject": "biology",
+    "title": "Основы генетики",
+    "summary": "Школьная тема по предмету «Биология», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-1",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Кинематика",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-2",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Динамика",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-3",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Законы сохранения",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-4",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Молекулярно-кинетическая теория",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-5",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Термодинамика",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-6",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Электростатика",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-physics-7",
+    "grade": 10,
+    "subject": "physics",
+    "title": "Постоянный электрический ток",
+    "summary": "Школьная тема по предмету «Физика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-1",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Строение атома и периодический закон",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-2",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Химическая связь",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-3",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Скорость химической реакции",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-4",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Химическое равновесие",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-5",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Окислительно-восстановительные реакции",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-6",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Растворы",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-chemistry-7",
+    "grade": 10,
+    "subject": "chemistry",
+    "title": "Основы органической химии",
+    "summary": "Школьная тема по предмету «Химия», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-1",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Современная политическая карта мира",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-2",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Природные ресурсы мира",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-3",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Население мира",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-4",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Мировое хозяйство",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-5",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Отрасли мировой экономики",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-geography-6",
+    "grade": 10,
+    "subject": "geography",
+    "title": "Глобальные проблемы",
+    "summary": "Школьная тема по предмету «География», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-1",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Информация и информационные процессы",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-2",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Кодирование информации",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-3",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Алгоритмы и структуры данных",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-4",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Программирование",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-5",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Базы данных и SQL: основы",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-6",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Компьютерные сети",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-informatics-7",
+    "grade": 10,
+    "subject": "informatics",
+    "title": "Информационная безопасность",
+    "summary": "Школьная тема по предмету «Информатика», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-1",
+    "grade": 10,
+    "subject": "social",
+    "title": "Общество как система",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-2",
+    "grade": 10,
+    "subject": "social",
+    "title": "Экономика и рынок",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-3",
+    "grade": 10,
+    "subject": "social",
+    "title": "Фирма и предпринимательство",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-4",
+    "grade": 10,
+    "subject": "social",
+    "title": "Социальная структура",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-5",
+    "grade": 10,
+    "subject": "social",
+    "title": "Политическая система",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g10-social-6",
+    "grade": 10,
+    "subject": "social",
+    "title": "Государство и право",
+    "summary": "Школьная тема по предмету «Обществознание», 10 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-1",
+    "grade": 11,
+    "subject": "math",
+    "title": "Производная и её применение",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-2",
+    "grade": 11,
+    "subject": "math",
+    "title": "Первообразная и интеграл: основы",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-3",
+    "grade": 11,
+    "subject": "math",
+    "title": "Логарифмические уравнения и неравенства",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-4",
+    "grade": 11,
+    "subject": "math",
+    "title": "Показательные уравнения и неравенства",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-5",
+    "grade": 11,
+    "subject": "math",
+    "title": "Тригонометрические уравнения",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-6",
+    "grade": 11,
+    "subject": "math",
+    "title": "Комбинаторика",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-7",
+    "grade": 11,
+    "subject": "math",
+    "title": "Теория вероятностей",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-8",
+    "grade": 11,
+    "subject": "math",
+    "title": "Статистика",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-9",
+    "grade": 11,
+    "subject": "math",
+    "title": "Многогранники",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-10",
+    "grade": 11,
+    "subject": "math",
+    "title": "Тела вращения",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-math-11",
+    "grade": 11,
+    "subject": "math",
+    "title": "Объёмы и площади поверхностей",
+    "summary": "Школьная тема по предмету «Математика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-1",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Орфографические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-2",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Пунктуационные нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-3",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Грамматические нормы",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-4",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Средства выразительности речи",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-5",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Функциональные стили",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-russian-6",
+    "grade": 11,
+    "subject": "russian",
+    "title": "Аргументация и сочинение",
+    "summary": "Школьная тема по предмету «Русский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-1",
+    "grade": 11,
+    "subject": "literature",
+    "title": "Русская литература конца XIX века",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-2",
+    "grade": 11,
+    "subject": "literature",
+    "title": "Литература Серебряного века",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-3",
+    "grade": 11,
+    "subject": "literature",
+    "title": "Литература XX века",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-4",
+    "grade": 11,
+    "subject": "literature",
+    "title": "М. А. Булгаков",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-5",
+    "grade": 11,
+    "subject": "literature",
+    "title": "М. А. Шолохов",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-6",
+    "grade": 11,
+    "subject": "literature",
+    "title": "Поэзия XX века",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-literature-7",
+    "grade": 11,
+    "subject": "literature",
+    "title": "Современная литература",
+    "summary": "Школьная тема по предмету «Литература», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-1",
+    "grade": 11,
+    "subject": "english",
+    "title": "Подготовка к итоговой аттестации",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-2",
+    "grade": 11,
+    "subject": "english",
+    "title": "Сложные условные конструкции",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-3",
+    "grade": 11,
+    "subject": "english",
+    "title": "Инверсия и усилительные конструкции",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-4",
+    "grade": 11,
+    "subject": "english",
+    "title": "Фразовые глаголы",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-5",
+    "grade": 11,
+    "subject": "english",
+    "title": "Эссе и формальная переписка",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-english-6",
+    "grade": 11,
+    "subject": "english",
+    "title": "Чтение и аудирование высокого уровня",
+    "summary": "Школьная тема по предмету «Английский язык», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-1",
+    "grade": 11,
+    "subject": "history",
+    "title": "Великая Отечественная война",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-2",
+    "grade": 11,
+    "subject": "history",
+    "title": "Вторая мировая война",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-3",
+    "grade": 11,
+    "subject": "history",
+    "title": "Послевоенный мир",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-4",
+    "grade": 11,
+    "subject": "history",
+    "title": "СССР во второй половине XX века",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-5",
+    "grade": 11,
+    "subject": "history",
+    "title": "Перестройка",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-6",
+    "grade": 11,
+    "subject": "history",
+    "title": "Распад СССР",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-history-7",
+    "grade": 11,
+    "subject": "history",
+    "title": "Россия в современном мире",
+    "summary": "Школьная тема по предмету «История», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-1",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Эволюционное учение",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-2",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Популяции и виды",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-3",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Экосистемы и круговорот веществ",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-4",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Биосфера",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-5",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Биотехнология",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-biology-6",
+    "grade": 11,
+    "subject": "biology",
+    "title": "Генная инженерия: основы",
+    "summary": "Школьная тема по предмету «Биология», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-1",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Магнитное поле",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-2",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Электромагнитная индукция",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-3",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Электромагнитные колебания и волны",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-4",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Оптика",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-5",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Квантовая физика",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-6",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Атомное ядро",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-physics-7",
+    "grade": 11,
+    "subject": "physics",
+    "title": "Элементы теории относительности",
+    "summary": "Школьная тема по предмету «Физика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-1",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Углеводороды",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-2",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Спирты и фенолы",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-3",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Альдегиды и карбоновые кислоты",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-4",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Сложные эфиры и жиры",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-5",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Углеводы",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-6",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Амины и аминокислоты",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-7",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Белки и полимеры",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-chemistry-8",
+    "grade": 11,
+    "subject": "chemistry",
+    "title": "Химия и окружающая среда",
+    "summary": "Школьная тема по предмету «Химия», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-geography-1",
+    "grade": 11,
+    "subject": "geography",
+    "title": "Мировая экономика",
+    "summary": "Школьная тема по предмету «География», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-geography-2",
+    "grade": 11,
+    "subject": "geography",
+    "title": "Международная специализация",
+    "summary": "Школьная тема по предмету «География», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-geography-3",
+    "grade": 11,
+    "subject": "geography",
+    "title": "Глобальные экологические проблемы",
+    "summary": "Школьная тема по предмету «География», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-geography-4",
+    "grade": 11,
+    "subject": "geography",
+    "title": "Региональная характеристика мира",
+    "summary": "Школьная тема по предмету «География», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-geography-5",
+    "grade": 11,
+    "subject": "geography",
+    "title": "Россия в мировом хозяйстве",
+    "summary": "Школьная тема по предмету «География», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-1",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Сложность алгоритмов: основы",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-2",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Программирование и анализ алгоритмов",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-3",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Моделирование и компьютерный эксперимент",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-4",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Базы данных",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-5",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Сети и протоколы",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-6",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Кибербезопасность",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-informatics-7",
+    "grade": 11,
+    "subject": "informatics",
+    "title": "Искусственный интеллект: основы",
+    "summary": "Школьная тема по предмету «Информатика», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-1",
+    "grade": 11,
+    "subject": "social",
+    "title": "Экономика и экономический рост",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-2",
+    "grade": 11,
+    "subject": "social",
+    "title": "Финансы и налоги",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-3",
+    "grade": 11,
+    "subject": "social",
+    "title": "Политическая власть",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-4",
+    "grade": 11,
+    "subject": "social",
+    "title": "Гражданское общество",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-5",
+    "grade": 11,
+    "subject": "social",
+    "title": "Правовое государство",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-6",
+    "grade": 11,
+    "subject": "social",
+    "title": "Конституционное право",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-7",
+    "grade": 11,
+    "subject": "social",
+    "title": "Трудовое и семейное право",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  },
+  {
+    "id": "g11-social-8",
+    "grade": 11,
+    "subject": "social",
+    "title": "Международное право",
+    "summary": "Школьная тема по предмету «Обществознание», 11 класс.",
+    "content": null
+  }
+]
